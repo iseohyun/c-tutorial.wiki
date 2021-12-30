@@ -1,4 +1,5 @@
-설문 : [등록](https://forms.gle/bhBHnMEQdbVknB4A9)
+https://example-code.tistory.com/entry/Visual-Studio-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0
+
 
 [환경설정](https://1drv.ms/p/s!AkjeMy1HKUELhZpKy10NDlIQ-Qyw-A?e=zHorg7)
 
